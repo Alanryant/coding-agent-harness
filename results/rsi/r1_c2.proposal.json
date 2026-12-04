@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\n    \"rationale\": \"Based on the failure patterns, I observe that many issues involve incorrect patch creation where agents fail to properly generate or apply patches. The 'not_fixed' and 'patch_apply_failed' failures suggest agents need better guidance on creating valid patches. Additionally, several regressions indicate agents aren't adequately verifying their changes don't break existing functionality.\",\n    \"edits\": [\n        {\n            \"op\": \"add_lesson\",\n            \"text\": \"Always verify your changes with comprehensive tests before creating patches. If a test fails, identify whether it's due to your change or pre-existing issues.\"\n        },\n        {\n            \"op\": \"add_lesson\",\n            \"text\": \"When creating patches, ensure they apply cleanly to the original codebase. Test patch application with 'git apply --check' before final submission.\"\n        }\n    ]\n}"
+  }
+ ],
+ "rationale": "Based on the failure patterns, I observe that many issues involve incorrect patch creation where agents fail to properly generate or apply patches. The 'not_fixed' and 'patch_apply_failed' failures suggest agents need better guidance on creating valid patches. Additionally, several regressions indicate agents aren't adequately verifying their changes don't break existing functionality.",
+ "edits": [
+  {
+   "op": "add_lesson",
+   "text": "Always verify your changes with comprehensive tests before creating patches. If a test fails, identify whether it's due to your change or pre-existing issues."
+  },
+  {
+   "op": "add_lesson",
+   "text": "When creating patches, ensure they apply cleanly to the original codebase. Test patch application with 'git apply --check' before final submission."
+  }
+ ],
+ "spec": {
+  "name": "r1_c2",
+  "guidelines": [],
+  "lessons": [
+   "Always verify your changes with comprehensive tests before creating patches. If a test fails, identify whether it's due to your change or pre-existing issues.",
+   "When creating patches, ensure they apply cleanly to the original codebase. Test patch application with 'git apply --check' before final submission."
+  ],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

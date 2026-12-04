@@ -1,0 +1,316 @@
+{
+ "incumbent": "base",
+ "inc_spec": {
+  "name": "base",
+  "guidelines": [],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ },
+ "inc_archived_A": 0.2978723404255319,
+ "rounds": [
+  {
+   "deltas_A": [
+    -0.10638297872340426,
+    0.0425531914893617,
+    -0.06382978723404255
+   ],
+   "k_star": 1,
+   "score_A_k": 0.3617021276595745,
+   "inc_A_fresh": 0.3191489361702128,
+   "inc_A_archived": 0.2978723404255319,
+   "wins_A": 6,
+   "losses_A": 4,
+   "p_mcnemar_A": 0.376953125,
+   "delta_noise_A": 0.1276595744680851,
+   "greedy_stale": true,
+   "greedy_fresh": true,
+   "mcnemar": false,
+   "noise_gate": false,
+   "delta_B": 0.043478260869565216,
+   "wins_B": 6,
+   "losses_B": 4,
+   "confirm": true,
+   "optimism": -0.0009250693802035151,
+   "ours": false,
+   "round": 1,
+   "incumbent": "base",
+   "candidates": [
+    "r1_c0",
+    "r1_c1",
+    "r1_c2"
+   ],
+   "candidate_specs": [
+    {
+     "name": "r1_c0",
+     "guidelines": [
+      "Always use 'git diff' to generate patches and verify they apply cleanly before submission.",
+      "Run 'python -m py_compile' on modified Python files to catch syntax errors before submitting patches."
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": true,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r1_c1",
+     "guidelines": [
+      "Always verify that git diff produces non-empty output before submitting a patch",
+      "Run pyflakes on your modified files to catch syntax errors before submitting"
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": true,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r1_c2",
+     "guidelines": [],
+     "lessons": [
+      "Always verify your changes with comprehensive tests before creating patches. If a test fails, identify whether it's due to your change or pre-existing issues.",
+      "When creating patches, ensure they apply cleanly to the original codebase. Test patch application with 'git apply --check' before final submission."
+     ],
+     "obs_max_chars": 10000,
+     "lint_feedback": false,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    }
+   ],
+   "n_proposals": 3,
+   "n_invalid": 0,
+   "rationales": [
+    "Based on the failure patterns, many issues involve patch creation failures where the agent fails to properly generate or apply patches. The 'not_fixed' and 'patch_apply_failed' outcomes suggest the agent needs better guidance on patch generation and validation. Adding lint feedback would catch syntax errors early, while adding specific guidelines for patch creation would address the core issue of improper patch formatting.",
+    "Based on the failure patterns, many issues involve patch creation failures where the agent fails to properly generate or apply patches. The most common issue is that commands like 'git diff' produce no output or empty patches, causing the task to fail. Adding lint feedback would catch syntax errors early, and adding a guideline about verifying patch content before submission would prevent empty patch submissions.",
+    "Based on the failure patterns, I observe that many issues involve incorrect patch creation where agents fail to properly generate or apply patches. The 'not_fixed' and 'patch_apply_failed' failures suggest agents need better guidance on creating valid patches. Additionally, several regressions indicate agents aren't adequately verifying their changes don't break existing functionality."
+   ],
+   "accepted_by_ours": false
+  },
+  {
+   "deltas_A": [
+    0.02127659574468085,
+    -0.0425531914893617,
+    -0.02127659574468085
+   ],
+   "k_star": 0,
+   "score_A_k": 0.3191489361702128,
+   "inc_A_fresh": 0.2978723404255319,
+   "inc_A_archived": 0.2978723404255319,
+   "wins_A": 5,
+   "losses_A": 4,
+   "p_mcnemar_A": 0.5,
+   "delta_noise_A": 0.1276595744680851,
+   "greedy_stale": true,
+   "greedy_fresh": true,
+   "mcnemar": false,
+   "noise_gate": false,
+   "delta_B": 0.0,
+   "wins_B": 4,
+   "losses_B": 4,
+   "confirm": false,
+   "optimism": 0.02127659574468085,
+   "ours": false,
+   "round": 2,
+   "incumbent": "base",
+   "candidates": [
+    "r2_c0",
+    "r2_c1",
+    "r2_c2"
+   ],
+   "candidate_specs": [
+    {
+     "name": "r2_c0",
+     "guidelines": [
+      "Always use 'git diff -- <file>' to generate clean patches, never 'diff -u' or manual diff creation",
+      "Before submitting, verify your patch applies cleanly with 'git apply --check patch.txt'",
+      "For complex modifications, create a temporary backup file and use precise sed/awk commands with proper escaping"
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": false,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r2_c1",
+     "guidelines": [
+      "Always use 'git diff -- <file>' to create clean patches, never 'diff -u' directly",
+      "Before creating a patch, ensure 'git add <file>' is called first",
+      "Verify patch content with 'git diff --cached' before finalizing"
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": false,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r2_c2",
+     "guidelines": [],
+     "lessons": [
+      "When creating patches, always verify the exact diff format matches the expected output. Use 'git diff -- <file>' to generate clean, minimal patches rather than manual diff creation.",
+      "Avoid complex sed/replace operations that can introduce indentation errors or duplicate lines. Instead, write precise Python scripts to make targeted changes and verify them before patch generation."
+     ],
+     "obs_max_chars": 10000,
+     "lint_feedback": false,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    }
+   ],
+   "n_proposals": 3,
+   "n_invalid": 0,
+   "rationales": [
+    "The agent frequently fails due to incorrect patch generation and git operations. Many issues show 'patch_apply_failed' and 'regression' failures where the agent creates patches that don't apply cleanly or introduce new problems. The agent also struggles with complex text replacements and file modifications. Adding specific guidelines for proper patch creation and git workflow would directly address these recurring failures.",
+    "The agent frequently fails due to incorrect patch generation and git operations. Many failures show the agent successfully identifies fixes but struggles with creating proper patches or applying changes correctly. Adding specific guidelines for patch creation and git operations would help avoid these common mistakes.",
+    "The failure evidence shows agents struggle with creating correct patches that apply cleanly, particularly with indentation issues and complex text replacements. They often fail to produce minimal, focused changes that match the expected diff format. The most common failures involve patch application errors and regressions due to incorrect modifications."
+   ],
+   "accepted_by_ours": false
+  },
+  {
+   "deltas_A": [
+    0.0425531914893617,
+    0.06382978723404255,
+    0.0
+   ],
+   "k_star": 1,
+   "score_A_k": 0.2978723404255319,
+   "inc_A_fresh": 0.23404255319148937,
+   "inc_A_archived": 0.2978723404255319,
+   "wins_A": 5,
+   "losses_A": 2,
+   "p_mcnemar_A": 0.2265625,
+   "delta_noise_A": 0.1276595744680851,
+   "greedy_stale": false,
+   "greedy_fresh": true,
+   "mcnemar": false,
+   "noise_gate": false,
+   "delta_B": -0.043478260869565216,
+   "wins_B": 3,
+   "losses_B": 5,
+   "confirm": false,
+   "optimism": 0.10730804810360776,
+   "ours": false,
+   "round": 3,
+   "incumbent": "base",
+   "candidates": [
+    "r3_c0",
+    "r3_c1",
+    "r3_c2"
+   ],
+   "candidate_specs": [
+    {
+     "name": "r3_c0",
+     "guidelines": [
+      "Always validate your changes with 'python -m py_compile' before creating patches",
+      "Ensure patch files are created with 'git diff' and validate they apply cleanly before submission"
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": true,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r3_c1",
+     "guidelines": [
+      "Always validate your patch with 'git diff' before submission to ensure it applies cleanly.",
+      "When fixing issues, ensure your changes follow the existing code style and patterns exactly."
+     ],
+     "lessons": [],
+     "obs_max_chars": 10000,
+     "lint_feedback": true,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    },
+    {
+     "name": "r3_c2",
+     "guidelines": [],
+     "lessons": [
+      "For Django issues, always verify your patch applies cleanly by testing with 'git apply --check' before submission. If patch fails to apply, examine the exact diff format and ensure all imports/indentation match existing code style.",
+      "For SymPy issues, focus on minimal, targeted changes that directly address the core logic problem rather than trying to rewrite large sections. Test your fix with the exact failing example before creating the patch."
+     ],
+     "obs_max_chars": 10000,
+     "lint_feedback": false,
+     "todo": false,
+     "todo_every": 10,
+     "submit_check": false,
+     "compaction": false,
+     "compaction_keep_last": 8,
+     "compaction_trigger_tokens": 40000
+    }
+   ],
+   "n_proposals": 3,
+   "n_invalid": 0,
+   "rationales": [
+    "Based on the failure patterns, many issues fail due to patch application problems (patch_apply_failed) and regression detection. The agent struggles with creating correct patches and validating changes. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch creation and validation would help avoid common mistakes.",
+    "The failure evidence shows frequent 'patch_apply_failed' and 'regression' issues, indicating problems with patch generation and validation. Many cases show agents struggle with creating correct patches that apply cleanly. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch format and validation would help avoid application failures.",
+    "Based on the failure patterns, I observe that agents frequently struggle with patch creation and application, particularly when dealing with complex Django changes and sympy simplifications. They often fail to properly format patches or miss critical implementation details. Adding specific lessons about proper patch formatting and verification would help avoid these common pitfalls."
+   ],
+   "accepted_by_ours": false
+  }
+ ],
+ "delta_noise_A": 0.1276595744680851,
+ "digest_run": "/tmp/ziqiaohh_cah/runs/rsi/r3_inc_A",
+ "ungated": {
+  "lessons": [
+   "Always verify your changes with comprehensive tests before creating patches. If a test fails, identify whether it's due to your change or pre-existing issues.",
+   "When creating patches, ensure they apply cleanly to the original codebase. Test patch application with 'git apply --check' before final submission.",
+   "When creating patches, always verify the exact diff format matches the expected output. Use 'git diff -- <file>' to generate clean, minimal patches rather than manual diff creation.",
+   "Avoid complex sed/replace operations that can introduce indentation errors or duplicate lines. Instead, write precise Python scripts to make targeted changes and verify them before patch generation.",
+   "For Django issues, always verify your patch applies cleanly by testing with 'git apply --check' before submission. If patch fails to apply, examine the exact diff format and ensure all imports/indentation match existing code style.",
+   "For SymPy issues, focus on minimal, targeted changes that directly address the core logic problem rather than trying to rewrite large sections. Test your fix with the exact failing example before creating the patch."
+  ],
+  "score_B": 0.45652173913043476,
+  "base_r1_B": 0.43478260869565216,
+  "vs_base_r1": {
+   "n": 46,
+   "delta": 0.021739130434782608,
+   "ci95": [
+    -0.13043478260869565,
+    0.17391304347826086
+   ],
+   "wins": 7,
+   "losses": 6,
+   "p_mcnemar_two_sided": 1.0
+  }
+ }
+}

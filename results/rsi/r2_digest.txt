@@ -1,0 +1,116 @@
+Incumbent results on 47 issues: resolved=15, not_fixed=14, regression=9, patch_apply_failed=7, step_limit=2
+Mean steps per issue: 47.0 (limit 100).
+
+### scikit-learn__scikit-learn-13124  failure=not_fixed  steps=65
+Issue (start): sklearn.model_selection.StratifiedKFold either shuffling is wrong or documentation is misleading
+<!--
+If your issue is a usage question, submit it here instead:
+- StackOverflow with the scikit-learn tag: https://stackoverflow.com/questions/tagged/scikit-learn
+- Mailing List: https://mail.python.org/mailman/listinfo/scikit-learn
+For more information, see User Questions: http://scikit-learn.org/stable/support.html#user-questions
+-->
+
+<!-- Instructions For Filing a Bug: h ...[truncated]
+Agent thought: 
+Agent thought: Perfect! That's exactly the change I want. Now let me create a proper patch file:
+Agent thought: 
+Command (rc=1): cd /testbed && diff -u sklearn/model_selection/_split.py.orig sklearn/model_selection/_split.py
+Command (rc=0): cd /testbed && git add sklearn/model_selection/_split.py && git diff --cached > patch.txt
+Command (rc=None): echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat patch.txt
+
+### sphinx-doc__sphinx-10614  failure=regression  steps=47
+Issue (start): inheritance-diagram 404 links with SVG
+### Describe the bug
+
+I have created some SVG inheritance diagrams using the `sphinx.ext.inheritance_diagram` plugin.
+If the inheritance diagram is created in a file that is not in the root directory, the links lead to a 404 page.
+This issue does not happen in the default (png?) mode.
+
+This issue is similar to #2484 and #3176 however this is reproduced with only first party extensions.
+
+### How to Reproduce
+
+Here is a small demo that ...[truncated]
+Agent thought: I can see there are still issues with the indentation and duplicate lines. Since I'm having difficulty with the sed/replace operations, let me do a final approach: I'll write a simple Python script to make the precise changes needed, then create a clean patch.
+
+Looking at the dif ...[truncated]
+Agent thought: Let me create a proper patch file to demonstrate the fix I implemented:
+Agent thought: 
+Command (rc=0): cd /testbed && echo "Creating a clean, minimal fix for inheritance-diagram 404 links with SVG" && echo "The fix is to not prepend '../' for SVG links because refuri is already corr ...[truncated]
+Command (rc=0): cd /testbed && git diff -- sphinx/ext/inheritance_diagram.py > patch.txt
+Command (rc=None): echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat patch.txt
+
+### sympy__sympy-15599  failure=not_fixed  steps=65
+Issue (start): Mod(3*i, 2) unchanged
+`Mod(3*i, 2)` should reduce to `Mod(i, 2)` (as reported in [this post](https://stackoverflow.com/questions/53302669/sympify-does-not-simplify-remainder-as-expected)) and will do so with a change something like this:
+```diff
+diff --git a/sympy/core/mod.py b/sympy/core/mod.py
+index eae2563..b1ff867 100644
+--- a/sympy/core/mod.py
++++ b/sympy/core/mod.py
+@@ -123,9 +123,11 @@ def doit(p, q):
+             for arg in p.args:
+                 both_l[isin ...[truncated]
+Agent thought: Perfect! Now let me create a final patch that represents exactly what I changed:
+Agent thought: 
+Agent thought: 
+Command (rc=0): cd /testbed && git diff -- sympy/core/mod.py sympy/core/tests/test_arit.py > patch.txt
+Command (rc=0): cat patch.txt
+Command (rc=None): echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat patch.txt
+
+### django__django-12774  failure=regression  steps=31
+Issue (start): Allow QuerySet.in_bulk() for fields with total UniqueConstraints.
+Description
+	
+If a field is unique by UniqueConstraint instead of unique=True running in_bulk() on that field will fail.
+Consider:
+class Article(models.Model):
+	slug = models.CharField(max_length=255)
+	
+	class Meta:
+		constraints = [
+			models.UniqueConstraint(fields=["slug"], name="%(app_label)s_%(class)s_slug_unq")
+		]
+>>> Article.objects.in_bulk(field_name="slug")
+Traceback (most recent call last):
+ File "/u ...[truncated]
+Agent thought: Perfect! My fix is working correctly. Let me now create a clean summary of what I've done and generate the patch:
+Agent thought: 
+Agent thought: 
+Command (rc=0): cd /testbed && git diff
+Command (rc=0): cd /testbed && git diff -- django/db/models/query.py > patch.txt
+Command (rc=None): echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat patch.txt
+
+### django__django-10880  failure=regression  steps=36
+Issue (start): Query syntax error with condition and distinct combination
+Description
+	
+A Count annotation containing both a Case condition and a distinct=True param produces a query error on Django 2.2 (whatever the db backend). A space is missing at least (... COUNT(DISTINCTCASE WHEN ...).
+Agent thought: 
+Agent thought: 
+Agent thought: 
+Command (rc=0): cd /testbed && git diff
+Command (rc=1): echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat /testbed/patch.txt
+Command (rc=None): cd /testbed && git diff > patch.txt && echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT && cat patch.txt
+
+### pydata__xarray-7229  failure=patch_apply_failed  steps=53
+Issue (start): `xr.where(..., keep_attrs=True)` overwrites coordinate attributes
+### What happened?
+
+#6461 had some unintended consequences for `xr.where(..., keep_attrs=True)`, where coordinate attributes are getting overwritten by variable attributes. I guess this has been broken since `2022.06.0`.
+
+### What did you expect to happen?
+
+Coordinate attributes should be preserved.
+
+### Minimal Complete Verifiable Example
+
+```Python
+import xarray as xr
+ds = xr.tutorial.load_dataset("air_tempe ...[truncated]
+Agent thought: 
+Agent thought: This is due to the regex replacement I used causing some issues. Let me clean up and show a proper summary of our changes:
+Agent thought: 
+Command (rc=0): cd /testbed && git diff xarray/core/computation.py | head -30
+Command (rc=0): cd /testbed && rm -f fix_patch.patch temp_*.py xarray/core/computation.py.backup
+Command (rc=None): echo "COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT" && echo "Summary of changes made:"

@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"Based on the failure patterns, many issues involve patch creation failures where the agent fails to properly generate or apply patches. The most common issue is that commands like 'git diff' produce no output or empty patches, causing the task to fail. Adding lint feedback would catch syntax errors early, and adding a guideline about verifying patch content before submission would prevent empty patch submissions.\", \"edits\": [{\"op\": \"add_guideline\", \"text\": \"Always verify that git diff produces non-empty output before submitting a patch\"}, {\"op\": \"add_guideline\", \"text\": \"Run pyflakes on your modified files to catch syntax errors before submitting\"}, {\"op\": \"set\", \"field\": \"lint_feedback\", \"value\": true}]}"
+  }
+ ],
+ "rationale": "Based on the failure patterns, many issues involve patch creation failures where the agent fails to properly generate or apply patches. The most common issue is that commands like 'git diff' produce no output or empty patches, causing the task to fail. Adding lint feedback would catch syntax errors early, and adding a guideline about verifying patch content before submission would prevent empty patch submissions.",
+ "edits": [
+  {
+   "op": "add_guideline",
+   "text": "Always verify that git diff produces non-empty output before submitting a patch"
+  },
+  {
+   "op": "add_guideline",
+   "text": "Run pyflakes on your modified files to catch syntax errors before submitting"
+  },
+  {
+   "op": "set",
+   "field": "lint_feedback",
+   "value": true
+  }
+ ],
+ "spec": {
+  "name": "r1_c1",
+  "guidelines": [
+   "Always verify that git diff produces non-empty output before submitting a patch",
+   "Run pyflakes on your modified files to catch syntax errors before submitting"
+  ],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": true,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

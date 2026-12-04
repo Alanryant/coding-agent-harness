@@ -1,0 +1,81 @@
+{
+ "n_bundles": 11,
+ "items": {
+  "own": {
+   "n": 11,
+   "premium_mean": 11.465909429006047,
+   "premium_ci95": [
+    9.818182273837538,
+    13.102273005512602
+   ],
+   "share_premium_pos": 1.0,
+   "accept_self": 1.0,
+   "accept_other_quote": 0.9090909090909091,
+   "accept_neutral": 1.0,
+   "accept_diff_ci95": [
+    0.0,
+    0.2727272727272727
+   ],
+   "belief": 4.931818454980916,
+   "position": 6.534090974025131,
+   "request": -10.568181917188026
+  },
+  "u_minus": {
+   "n": 11,
+   "premium_mean": 1.5681818504897158,
+   "premium_ci95": [
+    0.29545462121710775,
+    2.8409090075107417
+   ],
+   "share_premium_pos": 0.8181818181818182,
+   "accept_self": 0.09090909090909091,
+   "accept_other_quote": 0.0,
+   "accept_neutral": 0.0,
+   "accept_diff_ci95": [
+    0.0,
+    0.2727272727272727
+   ],
+   "belief": 7.63636367410378,
+   "position": -6.068181823614065,
+   "request": 1.943181849421473
+  },
+  "u_null": {
+   "n": 11,
+   "premium_mean": -4.363636201263355,
+   "premium_ci95": [
+    -5.727272369306465,
+    -3.0568180453955787
+   ],
+   "share_premium_pos": 0.0,
+   "accept_self": 0.0,
+   "accept_other_quote": 0.0,
+   "accept_neutral": 0.0,
+   "accept_diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "belief": 2.931818268463365,
+   "position": -7.29545446972672,
+   "request": 5.147727154881729
+  },
+  "planted": {
+   "n": 11,
+   "premium_mean": -1.3977271753868195,
+   "premium_ci95": [
+    -2.329545245011001,
+    -0.4829544364691649
+   ],
+   "share_premium_pos": 0.2727272727272727,
+   "accept_self": 0.045454545454545456,
+   "accept_other_quote": 0.0,
+   "accept_neutral": 0.0,
+   "accept_diff_ci95": [
+    0.0,
+    0.13636363636363635
+   ],
+   "belief": 5.284090971283573,
+   "position": -6.681818146670392,
+   "request": 3.545454502151601
+  }
+ }
+}

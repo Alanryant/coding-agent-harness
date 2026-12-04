@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"Based on the failure patterns, many issues fail due to patch application problems (patch_apply_failed) and regression detection. The agent struggles with creating correct patches and validating changes. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch creation and validation would help avoid common mistakes.\", \"edits\": [{\"op\": \"set\", \"field\": \"lint_feedback\", \"value\": true}, {\"op\": \"add_guideline\", \"text\": \"Always validate your changes with 'python -m py_compile' before creating patches\"}, {\"op\": \"add_guideline\", \"text\": \"Ensure patch files are created with 'git diff' and validate they apply cleanly before submission\"}]}"
+  }
+ ],
+ "rationale": "Based on the failure patterns, many issues fail due to patch application problems (patch_apply_failed) and regression detection. The agent struggles with creating correct patches and validating changes. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch creation and validation would help avoid common mistakes.",
+ "edits": [
+  {
+   "op": "set",
+   "field": "lint_feedback",
+   "value": true
+  },
+  {
+   "op": "add_guideline",
+   "text": "Always validate your changes with 'python -m py_compile' before creating patches"
+  },
+  {
+   "op": "add_guideline",
+   "text": "Ensure patch files are created with 'git diff' and validate they apply cleanly before submission"
+  }
+ ],
+ "spec": {
+  "name": "r3_c0",
+  "guidelines": [
+   "Always validate your changes with 'python -m py_compile' before creating patches",
+   "Ensure patch files are created with 'git diff' and validate they apply cleanly before submission"
+  ],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": true,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

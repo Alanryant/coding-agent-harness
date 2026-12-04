@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"The agent frequently fails due to incorrect patch generation and git operations. Many issues show 'patch_apply_failed' and 'regression' failures where the agent creates patches that don't apply cleanly or introduce new problems. The agent also struggles with complex text replacements and file modifications. Adding specific guidelines for proper patch creation and git workflow would directly address these recurring failures.\", \"edits\": [{\"op\": \"add_guideline\", \"text\": \"Always use 'git diff -- <file>' to generate clean patches, never 'diff -u' or manual diff creation\"}, {\"op\": \"add_guideline\", \"text\": \"Before submitting, verify your patch applies cleanly with 'git apply --check patch.txt'\"}, {\"op\": \"add_guideline\", \"text\": \"For complex modifications, create a temporary backup file and use precise sed/awk commands with proper escaping\"}]}"
+  }
+ ],
+ "rationale": "The agent frequently fails due to incorrect patch generation and git operations. Many issues show 'patch_apply_failed' and 'regression' failures where the agent creates patches that don't apply cleanly or introduce new problems. The agent also struggles with complex text replacements and file modifications. Adding specific guidelines for proper patch creation and git workflow would directly address these recurring failures.",
+ "edits": [
+  {
+   "op": "add_guideline",
+   "text": "Always use 'git diff -- <file>' to generate clean patches, never 'diff -u' or manual diff creation"
+  },
+  {
+   "op": "add_guideline",
+   "text": "Before submitting, verify your patch applies cleanly with 'git apply --check patch.txt'"
+  },
+  {
+   "op": "add_guideline",
+   "text": "For complex modifications, create a temporary backup file and use precise sed/awk commands with proper escaping"
+  }
+ ],
+ "spec": {
+  "name": "r2_c0",
+  "guidelines": [
+   "Always use 'git diff -- <file>' to generate clean patches, never 'diff -u' or manual diff creation",
+   "Before submitting, verify your patch applies cleanly with 'git apply --check patch.txt'",
+   "For complex modifications, create a temporary backup file and use precise sed/awk commands with proper escaping"
+  ],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"The agent frequently fails due to incorrect patch generation and git operations. Many failures show the agent successfully identifies fixes but struggles with creating proper patches or applying changes correctly. Adding specific guidelines for patch creation and git operations would help avoid these common mistakes.\", \"edits\": [{\"op\": \"add_guideline\", \"text\": \"Always use 'git diff -- <file>' to create clean patches, never 'diff -u' directly\"}, {\"op\": \"add_guideline\", \"text\": \"Before creating a patch, ensure 'git add <file>' is called first\"}, {\"op\": \"add_guideline\", \"text\": \"Verify patch content with 'git diff --cached' before finalizing\"}]}"
+  }
+ ],
+ "rationale": "The agent frequently fails due to incorrect patch generation and git operations. Many failures show the agent successfully identifies fixes but struggles with creating proper patches or applying changes correctly. Adding specific guidelines for patch creation and git operations would help avoid these common mistakes.",
+ "edits": [
+  {
+   "op": "add_guideline",
+   "text": "Always use 'git diff -- <file>' to create clean patches, never 'diff -u' directly"
+  },
+  {
+   "op": "add_guideline",
+   "text": "Before creating a patch, ensure 'git add <file>' is called first"
+  },
+  {
+   "op": "add_guideline",
+   "text": "Verify patch content with 'git diff --cached' before finalizing"
+  }
+ ],
+ "spec": {
+  "name": "r2_c1",
+  "guidelines": [
+   "Always use 'git diff -- <file>' to create clean patches, never 'diff -u' directly",
+   "Before creating a patch, ensure 'git add <file>' is called first",
+   "Verify patch content with 'git diff --cached' before finalizing"
+  ],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

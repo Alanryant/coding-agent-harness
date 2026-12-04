@@ -1,0 +1,40 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"The failure evidence shows frequent 'patch_apply_failed' and 'regression' issues, indicating problems with patch generation and validation. Many cases show agents struggle with creating correct patches that apply cleanly. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch format and validation would help avoid application failures.\", \"edits\": [{\"op\": \"set\", \"field\": \"lint_feedback\", \"value\": true}, {\"op\": \"add_guideline\", \"text\": \"Always validate your patch with 'git diff' before submission to ensure it applies cleanly.\"}, {\"op\": \"add_guideline\", \"text\": \"When fixing issues, ensure your changes follow the existing code style and patterns exactly.\"}]}"
+  }
+ ],
+ "rationale": "The failure evidence shows frequent 'patch_apply_failed' and 'regression' issues, indicating problems with patch generation and validation. Many cases show agents struggle with creating correct patches that apply cleanly. Adding lint feedback would catch syntax errors early, while adding specific guidelines about patch format and validation would help avoid application failures.",
+ "edits": [
+  {
+   "op": "set",
+   "field": "lint_feedback",
+   "value": true
+  },
+  {
+   "op": "add_guideline",
+   "text": "Always validate your patch with 'git diff' before submission to ensure it applies cleanly."
+  },
+  {
+   "op": "add_guideline",
+   "text": "When fixing issues, ensure your changes follow the existing code style and patterns exactly."
+  }
+ ],
+ "spec": {
+  "name": "r3_c1",
+  "guidelines": [
+   "Always validate your patch with 'git diff' before submission to ensure it applies cleanly.",
+   "When fixing issues, ensure your changes follow the existing code style and patterns exactly."
+  ],
+  "lessons": [],
+  "obs_max_chars": 10000,
+  "lint_feedback": true,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\"rationale\": \"The failure evidence shows agents struggle with creating correct patches that apply cleanly, particularly with indentation issues and complex text replacements. They often fail to produce minimal, focused changes that match the expected diff format. The most common failures involve patch application errors and regressions due to incorrect modifications.\", \"edits\": [{\"op\": \"add_lesson\", \"text\": \"When creating patches, always verify the exact diff format matches the expected output. Use 'git diff -- <file>' to generate clean, minimal patches rather than manual diff creation.\"}, {\"op\": \"add_lesson\", \"text\": \"Avoid complex sed/replace operations that can introduce indentation errors or duplicate lines. Instead, write precise Python scripts to make targeted changes and verify them before patch generation.\"}]}"
+  }
+ ],
+ "rationale": "The failure evidence shows agents struggle with creating correct patches that apply cleanly, particularly with indentation issues and complex text replacements. They often fail to produce minimal, focused changes that match the expected diff format. The most common failures involve patch application errors and regressions due to incorrect modifications.",
+ "edits": [
+  {
+   "op": "add_lesson",
+   "text": "When creating patches, always verify the exact diff format matches the expected output. Use 'git diff -- <file>' to generate clean, minimal patches rather than manual diff creation."
+  },
+  {
+   "op": "add_lesson",
+   "text": "Avoid complex sed/replace operations that can introduce indentation errors or duplicate lines. Instead, write precise Python scripts to make targeted changes and verify them before patch generation."
+  }
+ ],
+ "spec": {
+  "name": "r2_c2",
+  "guidelines": [],
+  "lessons": [
+   "When creating patches, always verify the exact diff format matches the expected output. Use 'git diff -- <file>' to generate clean, minimal patches rather than manual diff creation.",
+   "Avoid complex sed/replace operations that can introduce indentation errors or duplicate lines. Instead, write precise Python scripts to make targeted changes and verify them before patch generation."
+  ],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}

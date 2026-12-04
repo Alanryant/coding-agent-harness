@@ -1,0 +1,1768 @@
+{
+ "astropy__astropy-14182": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 35,
+  "wall_s": 596.9,
+  "stats": {
+   "tokens_in": 259549,
+   "tokens_out": 3821,
+   "tokens_cached": 161472,
+   "cost": 0.019238,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 529
+ },
+ "astropy__astropy-13236": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 31,
+  "wall_s": 631.0,
+  "stats": {
+   "tokens_in": 184003,
+   "tokens_out": 3893,
+   "tokens_cached": 111680,
+   "cost": 0.01397,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1466
+ },
+ "astropy__astropy-7671": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 636.1,
+  "stats": {
+   "tokens_in": 213733,
+   "tokens_out": 4265,
+   "tokens_cached": 147264,
+   "cost": 0.016156,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 929
+ },
+ "django__django-10880": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 33,
+  "wall_s": 690.2,
+  "stats": {
+   "tokens_in": 215368,
+   "tokens_out": 4546,
+   "tokens_cached": 107840,
+   "cost": 0.016349,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 639
+ },
+ "django__django-12419": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 25,
+  "wall_s": 339.1,
+  "stats": {
+   "tokens_in": 121462,
+   "tokens_out": 2318,
+   "tokens_cached": 77440,
+   "cost": 0.009151,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 453
+ },
+ "django__django-11555": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 42,
+  "wall_s": 1004.6,
+  "stats": {
+   "tokens_in": 416562,
+   "tokens_out": 7875,
+   "tokens_cached": 195904,
+   "cost": 0.031364,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1524
+ },
+ "django__django-11490": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 59,
+  "wall_s": 1007.5,
+  "stats": {
+   "tokens_in": 599418,
+   "tokens_out": 7171,
+   "tokens_cached": 325472,
+   "cost": 0.045233,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 848
+ },
+ "astropy__astropy-8872": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 45,
+  "wall_s": 1019.1,
+  "stats": {
+   "tokens_in": 387942,
+   "tokens_out": 6613,
+   "tokens_cached": 195872,
+   "cost": 0.030151,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1069
+ },
+ "django__django-12304": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 29,
+  "wall_s": 424.7,
+  "stats": {
+   "tokens_in": 176528,
+   "tokens_out": 4216,
+   "tokens_cached": 116224,
+   "cost": 0.013537,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 706
+ },
+ "django__django-11141": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 55,
+  "wall_s": 1169.9,
+  "stats": {
+   "tokens_in": 705652,
+   "tokens_out": 10647,
+   "tokens_cached": 365696,
+   "cost": 0.053539,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 2,
+   "regression_rejections": 1
+  },
+  "patch_chars": 659
+ },
+ "django__django-11400": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 90,
+  "wall_s": 1224.2,
+  "stats": {
+   "tokens_in": 1053717,
+   "tokens_out": 8984,
+   "tokens_cached": 664192,
+   "cost": 0.077905,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1836
+ },
+ "django__django-12308": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 44,
+  "wall_s": 598.4,
+  "stats": {
+   "tokens_in": 670707,
+   "tokens_out": 5960,
+   "tokens_cached": 418432,
+   "cost": 0.048618,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 857
+ },
+ "astropy__astropy-13977": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 1251.7,
+  "stats": {
+   "tokens_in": 1354884,
+   "tokens_out": 10164,
+   "tokens_cached": 810496,
+   "cost": 0.097688,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 936
+ },
+ "django__django-13512": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 35,
+  "wall_s": 251.6,
+  "stats": {
+   "tokens_in": 260951,
+   "tokens_out": 3889,
+   "tokens_cached": 164928,
+   "cost": 0.019355,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 977
+ },
+ "django__django-11095": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 92,
+  "wall_s": 1324.7,
+  "stats": {
+   "tokens_in": 1314475,
+   "tokens_out": 8137,
+   "tokens_cached": 682368,
+   "cost": 0.096375,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 789
+ },
+ "django__django-13568": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 38,
+  "wall_s": 324.8,
+  "stats": {
+   "tokens_in": 421760,
+   "tokens_out": 5972,
+   "tokens_cached": 274592,
+   "cost": 0.031195,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1126
+ },
+ "django__django-12774": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 47,
+  "wall_s": 378.5,
+  "stats": {
+   "tokens_in": 440353,
+   "tokens_out": 6574,
+   "tokens_cached": 302656,
+   "cost": 0.032665,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1979
+ },
+ "django__django-12713": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 61,
+  "wall_s": 765.9,
+  "stats": {
+   "tokens_in": 700459,
+   "tokens_out": 10520,
+   "tokens_cached": 493728,
+   "cost": 0.051978,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1201
+ },
+ "django__django-11790": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 1469.6,
+  "stats": {
+   "tokens_in": 2134704,
+   "tokens_out": 14536,
+   "tokens_cached": 1419616,
+   "cost": 0.153499,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "django__django-13809": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 33,
+  "wall_s": 249.4,
+  "stats": {
+   "tokens_in": 233686,
+   "tokens_out": 3822,
+   "tokens_cached": 174432,
+   "cost": 0.017428,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1086
+ },
+ "django__django-14373": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 19,
+  "wall_s": 158.9,
+  "stats": {
+   "tokens_in": 137457,
+   "tokens_out": 2404,
+   "tokens_cached": 77056,
+   "cost": 0.011115,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 418
+ },
+ "django__django-12858": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 59,
+  "wall_s": 652.8,
+  "stats": {
+   "tokens_in": 861380,
+   "tokens_out": 12886,
+   "tokens_cached": 516032,
+   "cost": 0.063905,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 656
+ },
+ "django__django-14559": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 49,
+  "wall_s": 342.3,
+  "stats": {
+   "tokens_in": 467911,
+   "tokens_out": 5150,
+   "tokens_cached": 311968,
+   "cost": 0.034196,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 845
+ },
+ "django__django-12965": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 703.5,
+  "stats": {
+   "tokens_in": 1451164,
+   "tokens_out": 9641,
+   "tokens_cached": 1120576,
+   "cost": 0.104281,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 931
+ },
+ "django__django-14752": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 22,
+  "wall_s": 252.9,
+  "stats": {
+   "tokens_in": 214873,
+   "tokens_out": 5453,
+   "tokens_cached": 117472,
+   "cost": 0.016568,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1070
+ },
+ "django__django-13590": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 59,
+  "wall_s": 623.8,
+  "stats": {
+   "tokens_in": 802801,
+   "tokens_out": 12256,
+   "tokens_cached": 464640,
+   "cost": 0.059628,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 1
+  },
+  "patch_chars": 1098
+ },
+ "django__django-13807": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 85,
+  "wall_s": 590.2,
+  "stats": {
+   "tokens_in": 1384845,
+   "tokens_out": 10512,
+   "tokens_cached": 1014272,
+   "cost": 0.101579,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 905
+ },
+ "django__django-14672": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 48,
+  "wall_s": 370.5,
+  "stats": {
+   "tokens_in": 518724,
+   "tokens_out": 5629,
+   "tokens_cached": 382112,
+   "cost": 0.038392,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 512
+ },
+ "django__django-14122": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 53,
+  "wall_s": 560.4,
+  "stats": {
+   "tokens_in": 1016847,
+   "tokens_out": 8860,
+   "tokens_cached": 522560,
+   "cost": 0.07366,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1036
+ },
+ "django__django-14007": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 75,
+  "wall_s": 671.6,
+  "stats": {
+   "tokens_in": 1267640,
+   "tokens_out": 10569,
+   "tokens_cached": 772352,
+   "cost": 0.091694,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1829
+ },
+ "django__django-15277": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 216.3,
+  "stats": {
+   "tokens_in": 179365,
+   "tokens_out": 3669,
+   "tokens_cached": 110976,
+   "cost": 0.013583,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 689
+ },
+ "django__django-15103": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 30,
+  "wall_s": 316.5,
+  "stats": {
+   "tokens_in": 142336,
+   "tokens_out": 3133,
+   "tokens_cached": 70048,
+   "cost": 0.0125,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1349
+ },
+ "django__django-14792": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 51,
+  "wall_s": 498.5,
+  "stats": {
+   "tokens_in": 572947,
+   "tokens_out": 7917,
+   "tokens_cached": 306240,
+   "cost": 0.043028,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1082
+ },
+ "django__django-15731": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 29,
+  "wall_s": 185.4,
+  "stats": {
+   "tokens_in": 180106,
+   "tokens_out": 3476,
+   "tokens_cached": 100864,
+   "cost": 0.013581,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 771
+ },
+ "django__django-15278": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 34,
+  "wall_s": 371.5,
+  "stats": {
+   "tokens_in": 402399,
+   "tokens_out": 5785,
+   "tokens_cached": 223552,
+   "cost": 0.029788,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 765
+ },
+ "django__django-14053": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 903.5,
+  "stats": {
+   "tokens_in": 1906710,
+   "tokens_out": 16420,
+   "tokens_cached": 1280352,
+   "cost": 0.138067,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 2
+  },
+  "patch_chars": 0
+ },
+ "django__django-15382": {
+  "resolved": 0,
+  "failure": "no_patch",
+  "exit_status": "Submitted",
+  "n_steps": 56,
+  "wall_s": 502.4,
+  "stats": {
+   "tokens_in": 546570,
+   "tokens_out": 9697,
+   "tokens_cached": 308256,
+   "cost": 0.040975,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "django__django-15315": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 64,
+  "wall_s": 540.1,
+  "stats": {
+   "tokens_in": 644935,
+   "tokens_out": 11201,
+   "tokens_cached": 372000,
+   "cost": 0.048282,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 719
+ },
+ "django__django-15268": {
+  "resolved": 0,
+  "failure": "no_patch",
+  "exit_status": "Submitted",
+  "n_steps": 69,
+  "wall_s": 657.4,
+  "stats": {
+   "tokens_in": 994116,
+   "tokens_out": 14911,
+   "tokens_cached": 574208,
+   "cost": 0.073763,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "django__django-15525": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 49,
+  "wall_s": 493.7,
+  "stats": {
+   "tokens_in": 624301,
+   "tokens_out": 7740,
+   "tokens_cached": 348416,
+   "cost": 0.045868,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 865
+ },
+ "django__django-15128": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 87,
+  "wall_s": 752.4,
+  "stats": {
+   "tokens_in": 1333104,
+   "tokens_out": 12562,
+   "tokens_cached": 753600,
+   "cost": 0.096835,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 679
+ },
+ "django__django-15022": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 1089.3,
+  "stats": {
+   "tokens_in": 1968094,
+   "tokens_out": 17440,
+   "tokens_cached": 1141120,
+   "cost": 0.14265,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 0
+ },
+ "django__django-15695": {
+  "resolved": 0,
+  "failure": "no_patch",
+  "exit_status": "Submitted",
+  "n_steps": 74,
+  "wall_s": 737.7,
+  "stats": {
+   "tokens_in": 1416072,
+   "tokens_out": 13593,
+   "tokens_cached": 778112,
+   "cost": 0.102931,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "django__django-16454": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 70,
+  "wall_s": 608.7,
+  "stats": {
+   "tokens_in": 910573,
+   "tokens_out": 8621,
+   "tokens_cached": 490752,
+   "cost": 0.066154,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1796
+ },
+ "django__django-15503": {
+  "resolved": 0,
+  "failure": "no_patch",
+  "exit_status": "Submitted",
+  "n_steps": 68,
+  "wall_s": 880.1,
+  "stats": {
+   "tokens_in": 1250651,
+   "tokens_out": 14690,
+   "tokens_cached": 609568,
+   "cost": 0.093344,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1
+  },
+  "patch_chars": 0
+ },
+ "django__django-15499": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 96,
+  "wall_s": 988.5,
+  "stats": {
+   "tokens_in": 1515422,
+   "tokens_out": 11845,
+   "tokens_cached": 838336,
+   "cost": 0.113096,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 2,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 921
+ },
+ "psf__requests-1142": {
+  "resolved": 0,
+  "failure": "patch_apply_failed",
+  "exit_status": "Submitted",
+  "n_steps": 53,
+  "wall_s": 482.4,
+  "stats": {
+   "tokens_in": 690580,
+   "tokens_out": 9024,
+   "tokens_cached": 329792,
+   "cost": 0.052788,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 653618
+ },
+ "psf__requests-2931": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 58,
+  "wall_s": 468.8,
+  "stats": {
+   "tokens_in": 588538,
+   "tokens_out": 7758,
+   "tokens_cached": 343424,
+   "cost": 0.044833,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 713
+ },
+ "django__django-15732": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 80,
+  "wall_s": 803.5,
+  "stats": {
+   "tokens_in": 1801751,
+   "tokens_out": 12981,
+   "tokens_cached": 923040,
+   "cost": 0.132453,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1392
+ },
+ "django__django-16560": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 653.5,
+  "stats": {
+   "tokens_in": 1366800,
+   "tokens_out": 9037,
+   "tokens_cached": 860672,
+   "cost": 0.098206,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "django__django-16901": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 73,
+  "wall_s": 663.9,
+  "stats": {
+   "tokens_in": 1231456,
+   "tokens_out": 12635,
+   "tokens_cached": 716544,
+   "cost": 0.08974,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 942
+ },
+ "django__django-16145": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 92,
+  "wall_s": 896.0,
+  "stats": {
+   "tokens_in": 1405276,
+   "tokens_out": 12769,
+   "tokens_cached": 825152,
+   "cost": 0.101945,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 1
+  },
+  "patch_chars": 766
+ },
+ "django__django-16631": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 782.6,
+  "stats": {
+   "tokens_in": 1823300,
+   "tokens_out": 14294,
+   "tokens_cached": 1232768,
+   "cost": 0.131633,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "pytest-dev__pytest-6202": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 33,
+  "wall_s": 190.0,
+  "stats": {
+   "tokens_in": 185936,
+   "tokens_out": 2929,
+   "tokens_cached": 123072,
+   "cost": 0.013836,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 395
+ },
+ "pylint-dev__pylint-6903": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 264.7,
+  "stats": {
+   "tokens_in": 248545,
+   "tokens_out": 4563,
+   "tokens_cached": 147488,
+   "cost": 0.019531,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 488
+ },
+ "pydata__xarray-2905": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 85,
+  "wall_s": 602.5,
+  "stats": {
+   "tokens_in": 992755,
+   "tokens_out": 10089,
+   "tokens_cached": 701696,
+   "cost": 0.073871,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 720
+ },
+ "pydata__xarray-3305": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 58,
+  "wall_s": 514.9,
+  "stats": {
+   "tokens_in": 914688,
+   "tokens_out": 6834,
+   "tokens_cached": 599008,
+   "cost": 0.068132,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1002
+ },
+ "pylint-dev__pylint-4661": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 54,
+  "wall_s": 429.0,
+  "stats": {
+   "tokens_in": 558792,
+   "tokens_out": 8598,
+   "tokens_cached": 325120,
+   "cost": 0.041523,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1634
+ },
+ "pytest-dev__pytest-5631": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 43,
+  "wall_s": 392.6,
+  "stats": {
+   "tokens_in": 404786,
+   "tokens_out": 7679,
+   "tokens_cached": 203008,
+   "cost": 0.030485,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 558
+ },
+ "scikit-learn__scikit-learn-14141": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 222.0,
+  "stats": {
+   "tokens_in": 175922,
+   "tokens_out": 3391,
+   "tokens_cached": 99200,
+   "cost": 0.013264,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 348
+ },
+ "pytest-dev__pytest-7205": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 57,
+  "wall_s": 384.8,
+  "stats": {
+   "tokens_in": 853245,
+   "tokens_out": 5263,
+   "tokens_cached": 526720,
+   "cost": 0.061201,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 563
+ },
+ "scikit-learn__scikit-learn-13439": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 34,
+  "wall_s": 259.7,
+  "stats": {
+   "tokens_in": 263196,
+   "tokens_out": 4377,
+   "tokens_cached": 151616,
+   "cost": 0.019649,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 480
+ },
+ "scikit-learn__scikit-learn-14496": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 26,
+  "wall_s": 314.5,
+  "stats": {
+   "tokens_in": 172744,
+   "tokens_out": 4112,
+   "tokens_cached": 58752,
+   "cost": 0.013243,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1013
+ },
+ "pydata__xarray-7229": {
+  "resolved": 0,
+  "failure": "step_limit",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 837.1,
+  "stats": {
+   "tokens_in": 2181756,
+   "tokens_out": 15983,
+   "tokens_cached": 1438208,
+   "cost": 0.157198,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 0
+ },
+ "sphinx-doc__sphinx-10614": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 358.7,
+  "stats": {
+   "tokens_in": 387701,
+   "tokens_out": 7403,
+   "tokens_cached": 201408,
+   "cost": 0.029212,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1399
+ },
+ "pydata__xarray-6721": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 68,
+  "wall_s": 920.7,
+  "stats": {
+   "tokens_in": 972006,
+   "tokens_out": 10470,
+   "tokens_cached": 540736,
+   "cost": 0.070972,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 2462
+ },
+ "sphinx-doc__sphinx-7440": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 49,
+  "wall_s": 366.0,
+  "stats": {
+   "tokens_in": 420534,
+   "tokens_out": 5090,
+   "tokens_cached": 239712,
+   "cost": 0.030863,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 1858
+ },
+ "sphinx-doc__sphinx-10673": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 50,
+  "wall_s": 438.4,
+  "stats": {
+   "tokens_in": 671713,
+   "tokens_out": 5163,
+   "tokens_cached": 332768,
+   "cost": 0.052085,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 2,
+   "regression_checks": 1
+  },
+  "patch_chars": 785
+ },
+ "scikit-learn__scikit-learn-13124": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 47,
+  "wall_s": 663.6,
+  "stats": {
+   "tokens_in": 946485,
+   "tokens_out": 12041,
+   "tokens_cached": 440032,
+   "cost": 0.069625,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 931
+ },
+ "pytest-dev__pytest-10051": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 91,
+  "wall_s": 988.8,
+  "stats": {
+   "tokens_in": 1653674,
+   "tokens_out": 19788,
+   "tokens_cached": 735008,
+   "cost": 0.123827,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1165
+ },
+ "scikit-learn__scikit-learn-12682": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "LimitsExceeded",
+  "n_steps": 100,
+  "wall_s": 862.0,
+  "stats": {
+   "tokens_in": 1877334,
+   "tokens_out": 12354,
+   "tokens_cached": 1070496,
+   "cost": 0.134873,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0
+  },
+  "patch_chars": 1791
+ },
+ "sphinx-doc__sphinx-7910": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 47,
+  "wall_s": 524.6,
+  "stats": {
+   "tokens_in": 627080,
+   "tokens_out": 10055,
+   "tokens_cached": 335616,
+   "cost": 0.048801,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 2114
+ },
+ "scikit-learn__scikit-learn-25931": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 79,
+  "wall_s": 742.1,
+  "stats": {
+   "tokens_in": 1445666,
+   "tokens_out": 11582,
+   "tokens_cached": 834944,
+   "cost": 0.106688,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1021
+ },
+ "sphinx-doc__sphinx-7590": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 70,
+  "wall_s": 621.3,
+  "stats": {
+   "tokens_in": 823054,
+   "tokens_out": 10127,
+   "tokens_cached": 384704,
+   "cost": 0.062569,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 2299
+ },
+ "sympy__sympy-16886": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 16,
+  "wall_s": 134.9,
+  "stats": {
+   "tokens_in": 94812,
+   "tokens_out": 1848,
+   "tokens_cached": 24064,
+   "cost": 0.007154,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 464
+ },
+ "sphinx-doc__sphinx-8721": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 60,
+  "wall_s": 501.1,
+  "stats": {
+   "tokens_in": 1015265,
+   "tokens_out": 6057,
+   "tokens_cached": 541920,
+   "cost": 0.075331,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 528
+ },
+ "sphinx-doc__sphinx-9591": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 55,
+  "wall_s": 463.8,
+  "stats": {
+   "tokens_in": 658042,
+   "tokens_out": 7229,
+   "tokens_cached": 364576,
+   "cost": 0.048087,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 3571
+ },
+ "sympy__sympy-17630": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 32,
+  "wall_s": 310.6,
+  "stats": {
+   "tokens_in": 327897,
+   "tokens_out": 6063,
+   "tokens_cached": 192544,
+   "cost": 0.02589,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1339
+ },
+ "sympy__sympy-12419": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 68,
+  "wall_s": 655.8,
+  "stats": {
+   "tokens_in": 990613,
+   "tokens_out": 11822,
+   "tokens_cached": 550144,
+   "cost": 0.074859,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 548
+ },
+ "sphinx-doc__sphinx-8621": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 71,
+  "wall_s": 975.6,
+  "stats": {
+   "tokens_in": 1755533,
+   "tokens_out": 23911,
+   "tokens_cached": 869568,
+   "cost": 0.129582,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 3750
+ },
+ "sphinx-doc__sphinx-9258": {
+  "resolved": 0,
+  "failure": "regression",
+  "exit_status": "Submitted",
+  "n_steps": 80,
+  "wall_s": 832.3,
+  "stats": {
+   "tokens_in": 1859257,
+   "tokens_out": 15026,
+   "tokens_cached": 883968,
+   "cost": 0.137383,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 2778
+ },
+ "sympy__sympy-13615": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 73,
+  "wall_s": 713.8,
+  "stats": {
+   "tokens_in": 1126343,
+   "tokens_out": 11865,
+   "tokens_cached": 619968,
+   "cost": 0.084018,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 485
+ },
+ "sympy__sympy-18211": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 52,
+  "wall_s": 382.1,
+  "stats": {
+   "tokens_in": 479717,
+   "tokens_out": 5438,
+   "tokens_cached": 307968,
+   "cost": 0.035103,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 811
+ },
+ "sympy__sympy-17318": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 59,
+  "wall_s": 494.3,
+  "stats": {
+   "tokens_in": 564703,
+   "tokens_out": 7977,
+   "tokens_cached": 368864,
+   "cost": 0.041763,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 381
+ },
+ "sympy__sympy-19783": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 48,
+  "wall_s": 372.1,
+  "stats": {
+   "tokens_in": 527413,
+   "tokens_out": 7332,
+   "tokens_cached": 336992,
+   "cost": 0.040211,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1105
+ },
+ "sympy__sympy-14976": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 85,
+  "wall_s": 650.3,
+  "stats": {
+   "tokens_in": 1429400,
+   "tokens_out": 10720,
+   "tokens_cached": 916288,
+   "cost": 0.10306,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 1023
+ },
+ "sympy__sympy-14531": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 87,
+  "wall_s": 812.7,
+  "stats": {
+   "tokens_in": 2015410,
+   "tokens_out": 14797,
+   "tokens_cached": 1343200,
+   "cost": 0.148577,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1338
+ },
+ "sympy__sympy-21847": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 29,
+  "wall_s": 204.9,
+  "stats": {
+   "tokens_in": 331835,
+   "tokens_out": 4929,
+   "tokens_cached": 208096,
+   "cost": 0.025392,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 1079
+ },
+ "sympy__sympy-15599": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 40,
+  "wall_s": 755.5,
+  "stats": {
+   "tokens_in": 409981,
+   "tokens_out": 6310,
+   "tokens_cached": 207168,
+   "cost": 0.03206,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 1,
+   "regression_checks": 1
+  },
+  "patch_chars": 704
+ },
+ "sympy__sympy-21612": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 41,
+  "wall_s": 303.6,
+  "stats": {
+   "tokens_in": 450685,
+   "tokens_out": 8708,
+   "tokens_cached": 305120,
+   "cost": 0.033986,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 20707
+ },
+ "sympy__sympy-16597": {
+  "resolved": 0,
+  "failure": "not_fixed",
+  "exit_status": "Submitted",
+  "n_steps": 69,
+  "wall_s": 923.5,
+  "stats": {
+   "tokens_in": 929075,
+   "tokens_out": 10129,
+   "tokens_cached": 612160,
+   "cost": 0.067871,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 581
+ },
+ "sympy__sympy-24661": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 72,
+  "wall_s": 402.1,
+  "stats": {
+   "tokens_in": 838461,
+   "tokens_out": 11100,
+   "tokens_cached": 661184,
+   "cost": 0.0618,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 1
+  },
+  "patch_chars": 2089
+ },
+ "sympy__sympy-22456": {
+  "resolved": 1,
+  "failure": "resolved",
+  "exit_status": "Submitted",
+  "n_steps": 92,
+  "wall_s": 621.2,
+  "stats": {
+   "tokens_in": 1239833,
+   "tokens_out": 13158,
+   "tokens_cached": 1010976,
+   "cost": 0.090473,
+   "lint_reports": 0,
+   "todo_reminders": 0,
+   "masked_obs": 0,
+   "format_errors": 0,
+   "regression_checks": 2,
+   "regression_rejections": 2
+  },
+  "patch_chars": 360
+ }
+}

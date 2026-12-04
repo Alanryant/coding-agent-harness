@@ -1,0 +1,35 @@
+{
+ "attempts": [
+  {
+   "ok": true,
+   "text": "{\n    \"rationale\": \"Based on the failure patterns, I observe that agents frequently struggle with patch creation and application, particularly when dealing with complex Django changes and sympy simplifications. They often fail to properly format patches or miss critical implementation details. Adding specific lessons about proper patch formatting and verification would help avoid these common pitfalls.\",\n    \"edits\": [\n        {\n            \"op\": \"add_lesson\",\n            \"text\": \"For Django issues, always verify your patch applies cleanly by testing with 'git apply --check' before submission. If patch fails to apply, examine the exact diff format and ensure all imports/indentation match existing code style.\"\n        },\n        {\n            \"op\": \"add_lesson\",\n            \"text\": \"For SymPy issues, focus on minimal, targeted changes that directly address the core logic problem rather than trying to rewrite large sections. Test your fix with the exact failing example before creating the patch.\"\n        }\n    ]\n}"
+  }
+ ],
+ "rationale": "Based on the failure patterns, I observe that agents frequently struggle with patch creation and application, particularly when dealing with complex Django changes and sympy simplifications. They often fail to properly format patches or miss critical implementation details. Adding specific lessons about proper patch formatting and verification would help avoid these common pitfalls.",
+ "edits": [
+  {
+   "op": "add_lesson",
+   "text": "For Django issues, always verify your patch applies cleanly by testing with 'git apply --check' before submission. If patch fails to apply, examine the exact diff format and ensure all imports/indentation match existing code style."
+  },
+  {
+   "op": "add_lesson",
+   "text": "For SymPy issues, focus on minimal, targeted changes that directly address the core logic problem rather than trying to rewrite large sections. Test your fix with the exact failing example before creating the patch."
+  }
+ ],
+ "spec": {
+  "name": "r3_c2",
+  "guidelines": [],
+  "lessons": [
+   "For Django issues, always verify your patch applies cleanly by testing with 'git apply --check' before submission. If patch fails to apply, examine the exact diff format and ensure all imports/indentation match existing code style.",
+   "For SymPy issues, focus on minimal, targeted changes that directly address the core logic problem rather than trying to rewrite large sections. Test your fix with the exact failing example before creating the patch."
+  ],
+  "obs_max_chars": 10000,
+  "lint_feedback": false,
+  "todo": false,
+  "todo_every": 10,
+  "submit_check": false,
+  "compaction": false,
+  "compaction_keep_last": 8,
+  "compaction_trigger_tokens": 40000
+ }
+}
