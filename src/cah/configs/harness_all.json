@@ -1,0 +1,6 @@
+{
+  "name": "all",
+  "lint_feedback": true,
+  "todo": true,
+  "compaction": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "testfb",
+  "patch_from_repo": true,
+  "test_hint": true,
+  "regression_check": true
+}
